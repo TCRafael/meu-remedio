@@ -1,0 +1,1 @@
+{"name":"Meu Remédio","short_name":"Meu Remédio","lang":"pt-BR","start_url":"./","scope":"./","display":"standalone","background_color":"#f2f6f3","theme_color":"#176747","icons":[{"src":"icon.png","sizes":"192x192","type":"image/png"},{"src":"icon512.png","sizes":"512x512","type":"image/png"}]}

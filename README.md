@@ -1,0 +1,4 @@
+# Meu Remédio 1.0 — protótipo local
+Publique os arquivos na raiz de um repositório GitHub Pages (Settings > Pages > Deploy from a branch > main / root). Abra a URL HTTPS no Safari do iPhone, Compartilhar > Adicionar à Tela de Início.
+
+Cadastro, confirmação diária, estoque, histórico e CSV são locais. Não há contas, sincronização, notificações automáticas ou acompanhamento remoto nesta versão. Não utilize como único mecanismo de lembrete; configure alarmes nativos conforme a prescrição. O estoque é estimado pelas confirmações, não por verificação física. Alterações de horários no mesmo dia podem criar novos registros previstos; confira antes de confirmar. Dados locais podem ser apagados pelo sistema ou pelo usuário. Não coloque dados médicos no GitHub. Teste com dados fictícios antes de utilizar. Próxima etapa: autenticação, banco privado, autorização familiar, sincronização e serviço de notificações.
